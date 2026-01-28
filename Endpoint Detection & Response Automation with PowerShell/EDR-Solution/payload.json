@@ -1,0 +1,43 @@
+{
+    "Timestamp": "2026-05-20T14:30:00Z",
+    "Hostname": "PROD-WEB-01",
+    "Username": "system_svc",
+    "OS": "Microsoft Windows Server 2022 Datacenter",
+    "PID": 3320,
+    "TelemetryType": "endpoint-full",
+    "Processes": [
+        {
+            "Name": "nginx",
+            "Id": 3320,
+            "CPU": 0.5,
+            "MemoryMB": 128.0,
+            "Path": "C:\\nginx\\nginx.exe",
+            "StartTime": "2026-05-20T10:00:00Z"
+        }
+    ],
+    "NetworkConnections": [
+        {
+            "LocalAddress": "192.168.10.50",
+            "LocalPort": 443,
+            "RemoteAddress": "10.0.0.1",
+            "RemotePort": 52345,
+            "State": "Established",
+            "OwningProcess": 3320,
+            "CreationTime": "2026-05-20T14:28:00Z"
+        }
+    ],
+    "CriticalServices": [
+        {
+            "Name": "NginxService",
+            "DisplayName": "Nginx Web Server",
+            "Status": "Running"
+        }
+    ],
+    "SystemMetrics": {
+        "UptimeDays": 12.5,
+        "TotalRAMGB": 32.0,
+        "CPULoad": 15,
+        "DiskUsage": 250.0
+    },
+    "Alerts": []
+}

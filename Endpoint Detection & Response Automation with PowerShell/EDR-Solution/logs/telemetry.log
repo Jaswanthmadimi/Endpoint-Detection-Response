@@ -1,0 +1,4070 @@
+{
+  "timestamp": "2026-01-28T22:24:06.243Z",
+  "data": {
+    "Timestamp": "2026-01-28T14:23:58.9857319-08:00",
+    "Hostname": "DESKTOP-3SVJNDE",
+    "Username": "desktop-3svjnde\\hyjwd",
+    "OS": "Microsoft Windows 10 Pro",
+    "PID": 9160,
+    "TelemetryType": "endpoint-full",
+    "Processes": [
+      {
+        "Name": "Code",
+        "Id": 4664,
+        "CPU": 58.95,
+        "MemoryMB": 350.2,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:12.9051406-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 1128,
+        "CPU": 29.36,
+        "MemoryMB": 254.3,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:16.4723529-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 8368,
+        "CPU": 29.17,
+        "MemoryMB": 172.4,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:27.7668450-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7064,
+        "CPU": 27.48,
+        "MemoryMB": 154.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:10.1508832-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 4084,
+        "CPU": 24.53,
+        "MemoryMB": 101.2,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:12.0055502-08:00"
+      },
+      {
+        "Name": "explorer",
+        "Id": 2472,
+        "CPU": 20,
+        "MemoryMB": 125,
+        "Path": "C:\\Windows\\Explorer.EXE",
+        "StartTime": "2026-01-28T14:17:22.2323488-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 9160,
+        "CPU": 17.27,
+        "MemoryMB": 99.3,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:20:42.2211680-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 7108,
+        "CPU": 13.19,
+        "MemoryMB": 177.9,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:17:53.5411123-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 3928,
+        "CPU": 12.98,
+        "MemoryMB": 158.9,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:18:11.9133771-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 2064,
+        "CPU": 12.97,
+        "MemoryMB": 71.6,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:19:58.6750419-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 5784,
+        "CPU": 10.28,
+        "MemoryMB": 61.8,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:20:27.8219172-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 8128,
+        "CPU": 10.14,
+        "MemoryMB": 106.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:15.9631391-08:00"
+      },
+      {
+        "Name": "SearchApp",
+        "Id": 5808,
+        "CPU": 6.83,
+        "MemoryMB": 160,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.Windows.Search_cw5n1h2txyewy\\SearchApp.exe",
+        "StartTime": "2026-01-28T14:17:38.0616834-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 1032,
+        "CPU": 6.75,
+        "MemoryMB": 50.4,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:17:57.6680660-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 4268,
+        "CPU": 5.67,
+        "MemoryMB": 41.5,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:17:57.5514886-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 1868,
+        "CPU": 5.17,
+        "MemoryMB": 123.1,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:18.9339503-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 332,
+        "CPU": 3.83,
+        "MemoryMB": 113.6,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:18:57.8125418-08:00"
+      },
+      {
+        "Name": "StartMenuExperienceHost",
+        "Id": 5412,
+        "CPU": 3.75,
+        "MemoryMB": 63.8,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe",
+        "StartTime": "2026-01-28T14:17:36.3794979-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 3420,
+        "CPU": 2.95,
+        "MemoryMB": 110.1,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:20:11.5962838-08:00"
+      },
+      {
+        "Name": "sihost",
+        "Id": 2128,
+        "CPU": 2.89,
+        "MemoryMB": 28.4,
+        "Path": "C:\\Windows\\system32\\sihost.exe",
+        "StartTime": "2026-01-28T14:17:16.0332544-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 5552,
+        "CPU": 2.81,
+        "MemoryMB": 26.7,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:36.8880300-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 2252,
+        "CPU": 2.09,
+        "MemoryMB": 37.1,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:16.2717762-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7808,
+        "CPU": 2.03,
+        "MemoryMB": 103.5,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:16.0470656-08:00"
+      },
+      {
+        "Name": "OneDrive",
+        "Id": 7164,
+        "CPU": 1.75,
+        "MemoryMB": 57.8,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "StartTime": "2026-01-28T14:17:54.6947461-08:00"
+      },
+      {
+        "Name": "SystemSettings",
+        "Id": 4744,
+        "CPU": 1.58,
+        "MemoryMB": 62.7,
+        "Path": "C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe",
+        "StartTime": "2026-01-28T14:23:23.2271134-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 2152,
+        "CPU": 1.52,
+        "MemoryMB": 29.3,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:16.0838731-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 1120,
+        "CPU": 1.08,
+        "MemoryMB": 30.9,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:22:56.5414183-08:00"
+      },
+      {
+        "Name": "node",
+        "Id": 4356,
+        "CPU": 0.97,
+        "MemoryMB": 45.9,
+        "Path": "C:\\Program Files\\nodejs\\node.exe",
+        "StartTime": "2026-01-28T14:21:29.5978680-08:00"
+      },
+      {
+        "Name": "ctfmon",
+        "Id": 2804,
+        "CPU": 0.89,
+        "MemoryMB": 19.6,
+        "Path": null,
+        "StartTime": "2026-01-28T14:17:17.5543919-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 6096,
+        "CPU": 0.67,
+        "MemoryMB": 25.7,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:39.3024837-08:00"
+      },
+      {
+        "Name": "taskhostw",
+        "Id": 2448,
+        "CPU": 0.67,
+        "MemoryMB": 16.1,
+        "Path": "C:\\Windows\\system32\\taskhostw.exe",
+        "StartTime": "2026-01-28T14:17:16.7152641-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 6708,
+        "CPU": 0.64,
+        "MemoryMB": 23.4,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:44.9713234-08:00"
+      },
+      {
+        "Name": "LockApp",
+        "Id": 6532,
+        "CPU": 0.62,
+        "MemoryMB": 42.4,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.LockApp_cw5n1h2txyewy\\LockApp.exe",
+        "StartTime": "2026-01-28T14:17:43.5809711-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 5524,
+        "CPU": 0.61,
+        "MemoryMB": 25.1,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:20:43.5100906-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 8016,
+        "CPU": 0.56,
+        "MemoryMB": 107.3,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:54.9183429-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 6604,
+        "CPU": 0.56,
+        "MemoryMB": 61,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:21:01.6159540-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 6392,
+        "CPU": 0.55,
+        "MemoryMB": 46,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:12.1093294-08:00"
+      },
+      {
+        "Name": "TextInputHost",
+        "Id": 8348,
+        "CPU": 0.52,
+        "MemoryMB": 37.9,
+        "Path": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe",
+        "StartTime": "2026-01-28T14:18:58.4761971-08:00"
+      },
+      {
+        "Name": "WWAHost",
+        "Id": 1872,
+        "CPU": 0.48,
+        "MemoryMB": 52.2,
+        "Path": "C:\\Windows\\system32\\wwahost.exe",
+        "StartTime": "2026-01-28T14:21:41.8426890-08:00"
+      },
+      {
+        "Name": "smartscreen",
+        "Id": 5068,
+        "CPU": 0.48,
+        "MemoryMB": 31.9,
+        "Path": "C:\\Windows\\System32\\smartscreen.exe",
+        "StartTime": "2026-01-28T14:17:31.1776538-08:00"
+      },
+      {
+        "Name": "ApplicationFrameHost",
+        "Id": 4408,
+        "CPU": 0.38,
+        "MemoryMB": 33,
+        "Path": "C:\\Windows\\system32\\ApplicationFrameHost.exe",
+        "StartTime": "2026-01-28T14:21:41.8402337-08:00"
+      },
+      {
+        "Name": "WinStore.App",
+        "Id": 6856,
+        "CPU": 0.3,
+        "MemoryMB": 49.3,
+        "Path": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_11910.1002.5.0_x64__8wekyb3d8bbwe\\WinStore.App.exe",
+        "StartTime": "2026-01-28T14:23:53.2335722-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 1496,
+        "CPU": 0.27,
+        "MemoryMB": 18.7,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:17:58.4522913-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 8984,
+        "CPU": 0.25,
+        "MemoryMB": 96.8,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:18:46.4087040-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 8232,
+        "CPU": 0.25,
+        "MemoryMB": 28.2,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:21:44.5962156-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 4052,
+        "CPU": 0.22,
+        "MemoryMB": 18.1,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:34.1335374-08:00"
+      },
+      {
+        "Name": "taskhostw",
+        "Id": 2408,
+        "CPU": 0.22,
+        "MemoryMB": 6.8,
+        "Path": "C:\\Windows\\system32\\taskhostw.exe",
+        "StartTime": "2026-01-28T14:17:16.6025471-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 852,
+        "CPU": 0.17,
+        "MemoryMB": 17.2,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:21:39.7454994-08:00"
+      },
+      {
+        "Name": "conhost",
+        "Id": 1312,
+        "CPU": 0.17,
+        "MemoryMB": 5.9,
+        "Path": "C:\\Windows\\system32\\conhost.exe",
+        "StartTime": "2026-01-28T14:19:57.8967174-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 5024,
+        "CPU": 0.14,
+        "MemoryMB": 12.6,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:19:16.4406284-08:00"
+      }
+    ],
+    "NetworkConnections": [
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49812,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49811,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49809,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49834,
+        "RemoteAddress": "14.98.16.10",
+        "RemotePort": 80,
+        "State": 5,
+        "OwningProcess": 8952,
+        "CreationTime": "2026-01-28T14:23:57.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49833,
+        "RemoteAddress": "34.143.72.2",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 1128,
+        "CreationTime": "2026-01-28T14:23:57.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49826,
+        "RemoteAddress": "34.143.75.2",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49823,
+        "RemoteAddress": "34.96.98.129",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 6392,
+        "CreationTime": "2026-01-28T14:23:52.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49822,
+        "RemoteAddress": "34.149.212.60",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 6392,
+        "CreationTime": "2026-01-28T14:23:52.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49819,
+        "RemoteAddress": "13.107.246.58",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 6392,
+        "CreationTime": "2026-01-28T14:23:32.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49814,
+        "RemoteAddress": "23.58.31.18",
+        "RemotePort": 80,
+        "State": 5,
+        "OwningProcess": 1860,
+        "CreationTime": "2026-01-28T14:22:59.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49813,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 1860,
+        "CreationTime": "2026-01-28T14:22:59.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49804,
+        "RemoteAddress": "40.74.81.198",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 5068,
+        "CreationTime": "2026-01-28T14:21:43.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49803,
+        "RemoteAddress": "40.74.81.198",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 5068,
+        "CreationTime": "2026-01-28T14:21:43.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49802,
+        "RemoteAddress": "40.74.81.198",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 5068,
+        "CreationTime": "2026-01-28T14:21:43.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49799,
+        "RemoteAddress": "23.58.31.18",
+        "RemotePort": 80,
+        "State": 5,
+        "OwningProcess": 1872,
+        "CreationTime": "2026-01-28T14:21:42.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49798,
+        "RemoteAddress": "104.215.41.138",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 5068,
+        "CreationTime": "2026-01-28T14:21:42.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49797,
+        "RemoteAddress": "104.215.41.138",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 5068,
+        "CreationTime": "2026-01-28T14:21:42.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49795,
+        "RemoteAddress": "23.57.53.203",
+        "RemotePort": 80,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49772,
+        "RemoteAddress": "185.199.110.133",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 4268,
+        "CreationTime": "2026-01-28T14:20:29.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49744,
+        "RemoteAddress": "199.232.210.172",
+        "RemotePort": 80,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49711,
+        "RemoteAddress": "104.208.16.92",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 6392,
+        "CreationTime": "2026-01-28T14:18:32.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49709,
+        "RemoteAddress": "4.213.25.240",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3316,
+        "CreationTime": "2026-01-28T14:18:30.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49683,
+        "RemoteAddress": "4.213.25.240",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3316,
+        "CreationTime": "2026-01-28T14:17:27.0000000-08:00"
+      }
+    ],
+    "CriticalServices": [
+      {
+        "Name": "AudioEndpointBuilder",
+        "DisplayName": "Windows Audio Endpoint Builder",
+        "Status": 4
+      },
+      {
+        "Name": "Audiosrv",
+        "DisplayName": "Windows Audio",
+        "Status": 4
+      },
+      {
+        "Name": "BFE",
+        "DisplayName": "Base Filtering Engine",
+        "Status": 4
+      },
+      {
+        "Name": "BITS",
+        "DisplayName": "Background Intelligent Transfer Service",
+        "Status": 4
+      },
+      {
+        "Name": "BrokerInfrastructure",
+        "DisplayName": "Background Tasks Infrastructure Service",
+        "Status": 4
+      },
+      {
+        "Name": "CDPSvc",
+        "DisplayName": "Connected Devices Platform Service",
+        "Status": 4
+      },
+      {
+        "Name": "CDPUserSvc_1d4e1",
+        "DisplayName": "CDPUserSvc_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "CoreMessagingRegistrar",
+        "DisplayName": "CoreMessaging",
+        "Status": 4
+      },
+      {
+        "Name": "CryptSvc",
+        "DisplayName": "Cryptographic Services",
+        "Status": 4
+      },
+      {
+        "Name": "DcomLaunch",
+        "DisplayName": "DCOM Server Process Launcher",
+        "Status": 4
+      },
+      {
+        "Name": "Dhcp",
+        "DisplayName": "DHCP Client",
+        "Status": 4
+      },
+      {
+        "Name": "DiagTrack",
+        "DisplayName": "Connected User Experiences and Telemetry",
+        "Status": 4
+      },
+      {
+        "Name": "DispBrokerDesktopSvc",
+        "DisplayName": "Display Policy Service",
+        "Status": 4
+      },
+      {
+        "Name": "Dnscache",
+        "DisplayName": "DNS Client",
+        "Status": 4
+      },
+      {
+        "Name": "DoSvc",
+        "DisplayName": "Delivery Optimization",
+        "Status": 4
+      },
+      {
+        "Name": "DPS",
+        "DisplayName": "Diagnostic Policy Service",
+        "Status": 4
+      },
+      {
+        "Name": "DusmSvc",
+        "DisplayName": "Data Usage",
+        "Status": 4
+      },
+      {
+        "Name": "EventLog",
+        "DisplayName": "Windows Event Log",
+        "Status": 4
+      },
+      {
+        "Name": "EventSystem",
+        "DisplayName": "COM+ Event System",
+        "Status": 4
+      },
+      {
+        "Name": "FontCache",
+        "DisplayName": "Windows Font Cache Service",
+        "Status": 4
+      },
+      {
+        "Name": "gpsvc",
+        "DisplayName": "Group Policy Client",
+        "Status": 4
+      },
+      {
+        "Name": "iphlpsvc",
+        "DisplayName": "IP Helper",
+        "Status": 4
+      },
+      {
+        "Name": "LanmanServer",
+        "DisplayName": "Server",
+        "Status": 4
+      },
+      {
+        "Name": "LanmanWorkstation",
+        "DisplayName": "Workstation",
+        "Status": 4
+      },
+      {
+        "Name": "LSM",
+        "DisplayName": "Local Session Manager",
+        "Status": 4
+      },
+      {
+        "Name": "mpssvc",
+        "DisplayName": "Windows Defender Firewall",
+        "Status": 4
+      },
+      {
+        "Name": "NlaSvc",
+        "DisplayName": "Network Location Awareness",
+        "Status": 4
+      },
+      {
+        "Name": "nsi",
+        "DisplayName": "Network Store Interface Service",
+        "Status": 4
+      },
+      {
+        "Name": "OneSyncSvc_1d4e1",
+        "DisplayName": "OneSyncSvc_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "Power",
+        "DisplayName": "Power",
+        "Status": 4
+      },
+      {
+        "Name": "ProfSvc",
+        "DisplayName": "User Profile Service",
+        "Status": 4
+      },
+      {
+        "Name": "RpcEptMapper",
+        "DisplayName": "RPC Endpoint Mapper",
+        "Status": 4
+      },
+      {
+        "Name": "RpcSs",
+        "DisplayName": "Remote Procedure Call (RPC)",
+        "Status": 4
+      },
+      {
+        "Name": "SamSs",
+        "DisplayName": "Security Accounts Manager",
+        "Status": 4
+      },
+      {
+        "Name": "Schedule",
+        "DisplayName": "Task Scheduler",
+        "Status": 4
+      },
+      {
+        "Name": "SENS",
+        "DisplayName": "System Event Notification Service",
+        "Status": 4
+      },
+      {
+        "Name": "SgrmBroker",
+        "DisplayName": "System Guard Runtime Monitor Broker",
+        "Status": 4
+      },
+      {
+        "Name": "ShellHWDetection",
+        "DisplayName": "Shell Hardware Detection",
+        "Status": 4
+      },
+      {
+        "Name": "Spooler",
+        "DisplayName": "Print Spooler",
+        "Status": 4
+      },
+      {
+        "Name": "StorSvc",
+        "DisplayName": "Storage Service",
+        "Status": 4
+      },
+      {
+        "Name": "SysMain",
+        "DisplayName": "SysMain",
+        "Status": 4
+      },
+      {
+        "Name": "SystemEventsBroker",
+        "DisplayName": "System Events Broker",
+        "Status": 4
+      },
+      {
+        "Name": "Themes",
+        "DisplayName": "Themes",
+        "Status": 4
+      },
+      {
+        "Name": "TrkWks",
+        "DisplayName": "Distributed Link Tracking Client",
+        "Status": 4
+      },
+      {
+        "Name": "UserManager",
+        "DisplayName": "User Manager",
+        "Status": 4
+      },
+      {
+        "Name": "UsoSvc",
+        "DisplayName": "Update Orchestrator Service",
+        "Status": 4
+      },
+      {
+        "Name": "Wcmsvc",
+        "DisplayName": "Windows Connection Manager",
+        "Status": 4
+      },
+      {
+        "Name": "WinDefend",
+        "DisplayName": "Microsoft Defender Antivirus Service",
+        "Status": 4
+      },
+      {
+        "Name": "Winmgmt",
+        "DisplayName": "Windows Management Instrumentation",
+        "Status": 4
+      },
+      {
+        "Name": "WpnService",
+        "DisplayName": "Windows Push Notifications System Service",
+        "Status": 4
+      },
+      {
+        "Name": "WpnUserService_1d4e1",
+        "DisplayName": "WpnUserService_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "wscsvc",
+        "DisplayName": "Security Center",
+        "Status": 4
+      },
+      {
+        "Name": "WSearch",
+        "DisplayName": "Windows Search",
+        "Status": 4
+      }
+    ],
+    "SystemMetrics": {
+      "UptimeDays": 0,
+      "TotalRAMGB": 7.5,
+      "CPULoad": 100,
+      "DiskUsage": 119.34980392456055
+    },
+    "Alerts": [
+      {
+        "Type": "HighSystemLoad",
+        "Severity": "HIGH",
+        "Load": 100
+      },
+      {
+        "Type": "ExternalConnections",
+        "Severity": "LOW",
+        "Count": 23,
+        "IPs": [
+          "::1",
+          "14.98.16.10",
+          "34.143.72.2",
+          "34.143.75.2",
+          "34.96.98.129",
+          "34.149.212.60",
+          "13.107.246.58",
+          "23.58.31.18",
+          "40.126.17.132",
+          "40.74.81.198",
+          "104.215.41.138",
+          "23.57.53.203",
+          "185.199.110.133",
+          "199.232.210.172",
+          "104.208.16.92",
+          "4.213.25.240"
+        ]
+      }
+    ]
+  }
+}
+{
+  "timestamp": "2026-01-28T22:33:18.030Z",
+  "data": {
+    "Timestamp": "2026-01-28T14:33:07.7500309-08:00",
+    "Hostname": "DESKTOP-3SVJNDE",
+    "Username": "desktop-3svjnde\\hyjwd",
+    "OS": "Microsoft Windows 10 Pro",
+    "PID": 6744,
+    "TelemetryType": "endpoint-full",
+    "Processes": [
+      {
+        "Name": "Code",
+        "Id": 6700,
+        "CPU": 35.83,
+        "MemoryMB": 301.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.7627610-08:00"
+      },
+      {
+        "Name": "explorer",
+        "Id": 2472,
+        "CPU": 22.05,
+        "MemoryMB": 123.9,
+        "Path": "C:\\Windows\\Explorer.EXE",
+        "StartTime": "2026-01-28T14:17:22.2323488-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7916,
+        "CPU": 16.11,
+        "MemoryMB": 93,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.3250388-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 6284,
+        "CPU": 11.2,
+        "MemoryMB": 131.6,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:20.5971870-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 6744,
+        "CPU": 9.61,
+        "MemoryMB": 68.4,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:33:00.3128462-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 1852,
+        "CPU": 8.95,
+        "MemoryMB": 69.5,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:31:48.5059351-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 5572,
+        "CPU": 8.42,
+        "MemoryMB": 69.7,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:32:23.1460903-08:00"
+      },
+      {
+        "Name": "SearchApp",
+        "Id": 5808,
+        "CPU": 7.12,
+        "MemoryMB": 162.1,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.Windows.Search_cw5n1h2txyewy\\SearchApp.exe",
+        "StartTime": "2026-01-28T14:17:38.0616834-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 8284,
+        "CPU": 6.14,
+        "MemoryMB": 246.3,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.8648706-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 6604,
+        "CPU": 5.11,
+        "MemoryMB": 113.4,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.8821796-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7288,
+        "CPU": 4.89,
+        "MemoryMB": 118.7,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.5259227-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 6108,
+        "CPU": 4.61,
+        "MemoryMB": 120.2,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:23.3045552-08:00"
+      },
+      {
+        "Name": "sihost",
+        "Id": 2128,
+        "CPU": 3.83,
+        "MemoryMB": 26.4,
+        "Path": "C:\\Windows\\system32\\sihost.exe",
+        "StartTime": "2026-01-28T14:17:16.0332544-08:00"
+      },
+      {
+        "Name": "StartMenuExperienceHost",
+        "Id": 5412,
+        "CPU": 3.8,
+        "MemoryMB": 64.2,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe",
+        "StartTime": "2026-01-28T14:17:36.3794979-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 5520,
+        "CPU": 3.41,
+        "MemoryMB": 135.2,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.3952103-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 5552,
+        "CPU": 3.23,
+        "MemoryMB": 24.9,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:36.8880300-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 2252,
+        "CPU": 2.22,
+        "MemoryMB": 35,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:16.2717762-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 2152,
+        "CPU": 1.81,
+        "MemoryMB": 29.1,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:16.0838731-08:00"
+      },
+      {
+        "Name": "OneDrive",
+        "Id": 7164,
+        "CPU": 1.8,
+        "MemoryMB": 57.7,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "StartTime": "2026-01-28T14:17:54.6947461-08:00"
+      },
+      {
+        "Name": "SystemSettings",
+        "Id": 4744,
+        "CPU": 1.58,
+        "MemoryMB": 5.1,
+        "Path": "C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe",
+        "StartTime": "2026-01-28T14:23:23.2271134-08:00"
+      },
+      {
+        "Name": "ctfmon",
+        "Id": 2804,
+        "CPU": 1.45,
+        "MemoryMB": 19.7,
+        "Path": null,
+        "StartTime": "2026-01-28T14:17:17.5543919-08:00"
+      },
+      {
+        "Name": "ShellExperienceHost",
+        "Id": 7296,
+        "CPU": 1.39,
+        "MemoryMB": 57.2,
+        "Path": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe",
+        "StartTime": "2026-01-28T14:27:16.2754043-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 4616,
+        "CPU": 1.12,
+        "MemoryMB": 38,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7093368-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 2688,
+        "CPU": 0.89,
+        "MemoryMB": 102.4,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.9004864-08:00"
+      },
+      {
+        "Name": "taskhostw",
+        "Id": 2448,
+        "CPU": 0.88,
+        "MemoryMB": 17.8,
+        "Path": "C:\\Windows\\system32\\taskhostw.exe",
+        "StartTime": "2026-01-28T14:17:16.7152641-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 6096,
+        "CPU": 0.75,
+        "MemoryMB": 25.4,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:39.3024837-08:00"
+      },
+      {
+        "Name": "TextInputHost",
+        "Id": 8348,
+        "CPU": 0.69,
+        "MemoryMB": 38,
+        "Path": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe",
+        "StartTime": "2026-01-28T14:18:58.4761971-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 6708,
+        "CPU": 0.67,
+        "MemoryMB": 23.1,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:44.9713234-08:00"
+      },
+      {
+        "Name": "LockApp",
+        "Id": 6532,
+        "CPU": 0.62,
+        "MemoryMB": 42.2,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.LockApp_cw5n1h2txyewy\\LockApp.exe",
+        "StartTime": "2026-01-28T14:17:43.5809711-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 5524,
+        "CPU": 0.62,
+        "MemoryMB": 19.2,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:20:43.5100906-08:00"
+      },
+      {
+        "Name": "smartscreen",
+        "Id": 5068,
+        "CPU": 0.5,
+        "MemoryMB": 31.4,
+        "Path": "C:\\Windows\\System32\\smartscreen.exe",
+        "StartTime": "2026-01-28T14:17:31.1776538-08:00"
+      },
+      {
+        "Name": "WWAHost",
+        "Id": 1872,
+        "CPU": 0.48,
+        "MemoryMB": 51.4,
+        "Path": "C:\\Windows\\system32\\wwahost.exe",
+        "StartTime": "2026-01-28T14:21:41.8426890-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 268,
+        "CPU": 0.44,
+        "MemoryMB": 23.2,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:27:16.6716683-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 2036,
+        "CPU": 0.41,
+        "MemoryMB": 103.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:50.6202596-08:00"
+      },
+      {
+        "Name": "ApplicationFrameHost",
+        "Id": 4408,
+        "CPU": 0.41,
+        "MemoryMB": 31.4,
+        "Path": "C:\\Windows\\system32\\ApplicationFrameHost.exe",
+        "StartTime": "2026-01-28T14:21:41.8402337-08:00"
+      },
+      {
+        "Name": "taskhostw",
+        "Id": 2408,
+        "CPU": 0.41,
+        "MemoryMB": 14,
+        "Path": "C:\\Windows\\system32\\taskhostw.exe",
+        "StartTime": "2026-01-28T14:17:16.6025471-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 4052,
+        "CPU": 0.34,
+        "MemoryMB": 20.3,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:34.1335374-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7932,
+        "CPU": 0.3,
+        "MemoryMB": 44,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.3388048-08:00"
+      },
+      {
+        "Name": "WinStore.App",
+        "Id": 6856,
+        "CPU": 0.3,
+        "MemoryMB": 4.2,
+        "Path": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_11910.1002.5.0_x64__8wekyb3d8bbwe\\WinStore.App.exe",
+        "StartTime": "2026-01-28T14:23:53.2335722-08:00"
+      },
+      {
+        "Name": "SystemSettingsBroker",
+        "Id": 8704,
+        "CPU": 0.27,
+        "MemoryMB": 18.3,
+        "Path": "C:\\Windows\\System32\\SystemSettingsBroker.exe",
+        "StartTime": "2026-01-28T14:27:16.9151810-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 8924,
+        "CPU": 0.19,
+        "MemoryMB": 24.7,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7245865-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 852,
+        "CPU": 0.17,
+        "MemoryMB": 17,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:21:39.7454994-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 8752,
+        "CPU": 0.16,
+        "MemoryMB": 18.7,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7396452-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 5024,
+        "CPU": 0.14,
+        "MemoryMB": 12.5,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:19:16.4406284-08:00"
+      },
+      {
+        "Name": "conhost",
+        "Id": 5324,
+        "CPU": 0.14,
+        "MemoryMB": 6.2,
+        "Path": "C:\\Windows\\system32\\conhost.exe",
+        "StartTime": "2026-01-28T14:31:46.9881420-08:00"
+      },
+      {
+        "Name": "UserOOBEBroker",
+        "Id": 6720,
+        "CPU": 0.11,
+        "MemoryMB": 9.2,
+        "Path": "C:\\Windows\\System32\\oobe\\UserOOBEBroker.exe",
+        "StartTime": "2026-01-28T14:23:24.2385453-08:00"
+      },
+      {
+        "Name": "SecurityHealthSystray",
+        "Id": 7048,
+        "CPU": 0.09,
+        "MemoryMB": 8.8,
+        "Path": "C:\\Windows\\System32\\SecurityHealthSystray.exe",
+        "StartTime": "2026-01-28T14:17:52.7697210-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 4020,
+        "CPU": 0.09,
+        "MemoryMB": 8.8,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:23:54.8790912-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 4404,
+        "CPU": 0.08,
+        "MemoryMB": 28.5,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:23.5879459-08:00"
+      },
+      {
+        "Name": "conhost",
+        "Id": 6672,
+        "CPU": 0.08,
+        "MemoryMB": 6.2,
+        "Path": "C:\\Windows\\system32\\conhost.exe",
+        "StartTime": "2026-01-28T14:32:22.9013661-08:00"
+      }
+    ],
+    "NetworkConnections": [
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49943,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 5,
+        "OwningProcess": 7180,
+        "CreationTime": "2026-01-28T14:33:07.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49942,
+        "RemoteAddress": "20.242.39.171",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3576,
+        "CreationTime": "2026-01-28T14:32:46.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49940,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49939,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49938,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49937,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49936,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49935,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49934,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49933,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49932,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49931,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49930,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49929,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49928,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49927,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49926,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49925,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49924,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49923,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49922,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49921,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49920,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49919,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49917,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49916,
+        "RemoteAddress": "4.144.132.114",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49915,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 1860,
+        "CreationTime": "2026-01-28T14:32:17.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49914,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 1860,
+        "CreationTime": "2026-01-28T14:32:17.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49913,
+        "RemoteAddress": "4.144.132.114",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49912,
+        "RemoteAddress": "4.213.25.242",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3316,
+        "CreationTime": "2026-01-28T14:32:15.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49911,
+        "RemoteAddress": "4.213.25.242",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3316,
+        "CreationTime": "2026-01-28T14:32:15.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49909,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49908,
+        "RemoteAddress": "150.171.73.16",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 7932,
+        "CreationTime": "2026-01-28T14:31:42.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49907,
+        "RemoteAddress": "104.208.16.90",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 7932,
+        "CreationTime": "2026-01-28T14:31:39.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49906,
+        "RemoteAddress": "13.107.213.58",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 7932,
+        "CreationTime": "2026-01-28T14:31:39.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49904,
+        "RemoteAddress": "13.107.5.93",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 7932,
+        "CreationTime": "2026-01-28T14:31:27.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49903,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49902,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49898,
+        "RemoteAddress": "150.171.27.11",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 4616,
+        "CreationTime": "2026-01-28T14:28:01.0000000-08:00"
+      }
+    ],
+    "CriticalServices": [
+      {
+        "Name": "AudioEndpointBuilder",
+        "DisplayName": "Windows Audio Endpoint Builder",
+        "Status": 4
+      },
+      {
+        "Name": "Audiosrv",
+        "DisplayName": "Windows Audio",
+        "Status": 4
+      },
+      {
+        "Name": "BFE",
+        "DisplayName": "Base Filtering Engine",
+        "Status": 4
+      },
+      {
+        "Name": "BITS",
+        "DisplayName": "Background Intelligent Transfer Service",
+        "Status": 4
+      },
+      {
+        "Name": "BrokerInfrastructure",
+        "DisplayName": "Background Tasks Infrastructure Service",
+        "Status": 4
+      },
+      {
+        "Name": "CDPSvc",
+        "DisplayName": "Connected Devices Platform Service",
+        "Status": 4
+      },
+      {
+        "Name": "CDPUserSvc_1d4e1",
+        "DisplayName": "CDPUserSvc_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "CoreMessagingRegistrar",
+        "DisplayName": "CoreMessaging",
+        "Status": 4
+      },
+      {
+        "Name": "CryptSvc",
+        "DisplayName": "Cryptographic Services",
+        "Status": 4
+      },
+      {
+        "Name": "DcomLaunch",
+        "DisplayName": "DCOM Server Process Launcher",
+        "Status": 4
+      },
+      {
+        "Name": "Dhcp",
+        "DisplayName": "DHCP Client",
+        "Status": 4
+      },
+      {
+        "Name": "DiagTrack",
+        "DisplayName": "Connected User Experiences and Telemetry",
+        "Status": 4
+      },
+      {
+        "Name": "DispBrokerDesktopSvc",
+        "DisplayName": "Display Policy Service",
+        "Status": 4
+      },
+      {
+        "Name": "Dnscache",
+        "DisplayName": "DNS Client",
+        "Status": 4
+      },
+      {
+        "Name": "DPS",
+        "DisplayName": "Diagnostic Policy Service",
+        "Status": 4
+      },
+      {
+        "Name": "DusmSvc",
+        "DisplayName": "Data Usage",
+        "Status": 4
+      },
+      {
+        "Name": "EventLog",
+        "DisplayName": "Windows Event Log",
+        "Status": 4
+      },
+      {
+        "Name": "EventSystem",
+        "DisplayName": "COM+ Event System",
+        "Status": 4
+      },
+      {
+        "Name": "FontCache",
+        "DisplayName": "Windows Font Cache Service",
+        "Status": 4
+      },
+      {
+        "Name": "gpsvc",
+        "DisplayName": "Group Policy Client",
+        "Status": 4
+      },
+      {
+        "Name": "iphlpsvc",
+        "DisplayName": "IP Helper",
+        "Status": 4
+      },
+      {
+        "Name": "LanmanServer",
+        "DisplayName": "Server",
+        "Status": 4
+      },
+      {
+        "Name": "LanmanWorkstation",
+        "DisplayName": "Workstation",
+        "Status": 4
+      },
+      {
+        "Name": "LSM",
+        "DisplayName": "Local Session Manager",
+        "Status": 4
+      },
+      {
+        "Name": "mpssvc",
+        "DisplayName": "Windows Defender Firewall",
+        "Status": 4
+      },
+      {
+        "Name": "NlaSvc",
+        "DisplayName": "Network Location Awareness",
+        "Status": 4
+      },
+      {
+        "Name": "nsi",
+        "DisplayName": "Network Store Interface Service",
+        "Status": 4
+      },
+      {
+        "Name": "OneSyncSvc_1d4e1",
+        "DisplayName": "OneSyncSvc_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "Power",
+        "DisplayName": "Power",
+        "Status": 4
+      },
+      {
+        "Name": "ProfSvc",
+        "DisplayName": "User Profile Service",
+        "Status": 4
+      },
+      {
+        "Name": "RpcEptMapper",
+        "DisplayName": "RPC Endpoint Mapper",
+        "Status": 4
+      },
+      {
+        "Name": "RpcSs",
+        "DisplayName": "Remote Procedure Call (RPC)",
+        "Status": 4
+      },
+      {
+        "Name": "SamSs",
+        "DisplayName": "Security Accounts Manager",
+        "Status": 4
+      },
+      {
+        "Name": "Schedule",
+        "DisplayName": "Task Scheduler",
+        "Status": 4
+      },
+      {
+        "Name": "SENS",
+        "DisplayName": "System Event Notification Service",
+        "Status": 4
+      },
+      {
+        "Name": "SgrmBroker",
+        "DisplayName": "System Guard Runtime Monitor Broker",
+        "Status": 4
+      },
+      {
+        "Name": "ShellHWDetection",
+        "DisplayName": "Shell Hardware Detection",
+        "Status": 4
+      },
+      {
+        "Name": "Spooler",
+        "DisplayName": "Print Spooler",
+        "Status": 4
+      },
+      {
+        "Name": "StorSvc",
+        "DisplayName": "Storage Service",
+        "Status": 4
+      },
+      {
+        "Name": "SysMain",
+        "DisplayName": "SysMain",
+        "Status": 4
+      },
+      {
+        "Name": "SystemEventsBroker",
+        "DisplayName": "System Events Broker",
+        "Status": 4
+      },
+      {
+        "Name": "Themes",
+        "DisplayName": "Themes",
+        "Status": 4
+      },
+      {
+        "Name": "TrkWks",
+        "DisplayName": "Distributed Link Tracking Client",
+        "Status": 4
+      },
+      {
+        "Name": "UserManager",
+        "DisplayName": "User Manager",
+        "Status": 4
+      },
+      {
+        "Name": "UsoSvc",
+        "DisplayName": "Update Orchestrator Service",
+        "Status": 4
+      },
+      {
+        "Name": "Wcmsvc",
+        "DisplayName": "Windows Connection Manager",
+        "Status": 4
+      },
+      {
+        "Name": "WinDefend",
+        "DisplayName": "Microsoft Defender Antivirus Service",
+        "Status": 4
+      },
+      {
+        "Name": "Winmgmt",
+        "DisplayName": "Windows Management Instrumentation",
+        "Status": 4
+      },
+      {
+        "Name": "WpnService",
+        "DisplayName": "Windows Push Notifications System Service",
+        "Status": 4
+      },
+      {
+        "Name": "WpnUserService_1d4e1",
+        "DisplayName": "WpnUserService_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "wscsvc",
+        "DisplayName": "Security Center",
+        "Status": 4
+      },
+      {
+        "Name": "WSearch",
+        "DisplayName": "Windows Search",
+        "Status": 4
+      }
+    ],
+    "SystemMetrics": {
+      "UptimeDays": 0,
+      "TotalRAMGB": 7.5,
+      "CPULoad": 7.822842277096509,
+      "DiskUsage": 119.34980392456055
+    },
+    "Alerts": {
+      "Type": "ExternalConnections",
+      "Severity": "LOW",
+      "Count": 39,
+      "IPs": [
+        "14.98.16.9",
+        "20.242.39.171",
+        "57.155.161.64",
+        "57.155.161.95",
+        "4.144.132.114",
+        "40.126.17.132",
+        "4.213.25.242",
+        "150.171.73.16",
+        "104.208.16.90",
+        "13.107.213.58",
+        "13.107.5.93",
+        "150.171.27.11"
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2026-01-28T22:33:52.311Z",
+  "data": {
+    "Timestamp": "2026-01-28T14:33:48.4276355-08:00",
+    "Hostname": "DESKTOP-3SVJNDE",
+    "Username": "desktop-3svjnde\\hyjwd",
+    "OS": "Microsoft Windows 10 Pro",
+    "PID": 6744,
+    "TelemetryType": "endpoint-full",
+    "Processes": [
+      {
+        "Name": "Code",
+        "Id": 6700,
+        "CPU": 40.23,
+        "MemoryMB": 309.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.7627610-08:00"
+      },
+      {
+        "Name": "explorer",
+        "Id": 2472,
+        "CPU": 23.19,
+        "MemoryMB": 124.3,
+        "Path": "C:\\Windows\\Explorer.EXE",
+        "StartTime": "2026-01-28T14:17:22.2323488-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7916,
+        "CPU": 18.62,
+        "MemoryMB": 97.3,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.3250388-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 6744,
+        "CPU": 14.86,
+        "MemoryMB": 112,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:33:00.3128462-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 6284,
+        "CPU": 13.28,
+        "MemoryMB": 134.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:20.5971870-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 1852,
+        "CPU": 9.03,
+        "MemoryMB": 69.6,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:31:48.5059351-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 5572,
+        "CPU": 8.42,
+        "MemoryMB": 69.5,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:32:23.1460903-08:00"
+      },
+      {
+        "Name": "SearchApp",
+        "Id": 5808,
+        "CPU": 7.12,
+        "MemoryMB": 162.1,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.Windows.Search_cw5n1h2txyewy\\SearchApp.exe",
+        "StartTime": "2026-01-28T14:17:38.0616834-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 8284,
+        "CPU": 6.7,
+        "MemoryMB": 203.6,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.8648706-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 5520,
+        "CPU": 6.5,
+        "MemoryMB": 170,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.3952103-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7288,
+        "CPU": 5.34,
+        "MemoryMB": 118.7,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.5259227-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 6604,
+        "CPU": 5.27,
+        "MemoryMB": 114,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.8821796-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 6108,
+        "CPU": 4.64,
+        "MemoryMB": 121.5,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:23.3045552-08:00"
+      },
+      {
+        "Name": "sihost",
+        "Id": 2128,
+        "CPU": 3.83,
+        "MemoryMB": 26.4,
+        "Path": "C:\\Windows\\system32\\sihost.exe",
+        "StartTime": "2026-01-28T14:17:16.0332544-08:00"
+      },
+      {
+        "Name": "StartMenuExperienceHost",
+        "Id": 5412,
+        "CPU": 3.8,
+        "MemoryMB": 64.2,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe",
+        "StartTime": "2026-01-28T14:17:36.3794979-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 5552,
+        "CPU": 3.23,
+        "MemoryMB": 24.9,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:36.8880300-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 2252,
+        "CPU": 2.22,
+        "MemoryMB": 35,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:16.2717762-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 8924,
+        "CPU": 2.17,
+        "MemoryMB": 54.8,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7245865-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 2152,
+        "CPU": 1.88,
+        "MemoryMB": 29.2,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:16.0838731-08:00"
+      },
+      {
+        "Name": "OneDrive",
+        "Id": 7164,
+        "CPU": 1.8,
+        "MemoryMB": 56.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "StartTime": "2026-01-28T14:17:54.6947461-08:00"
+      },
+      {
+        "Name": "ctfmon",
+        "Id": 2804,
+        "CPU": 1.8,
+        "MemoryMB": 19.7,
+        "Path": null,
+        "StartTime": "2026-01-28T14:17:17.5543919-08:00"
+      },
+      {
+        "Name": "SystemSettings",
+        "Id": 4744,
+        "CPU": 1.58,
+        "MemoryMB": 4.3,
+        "Path": "C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe",
+        "StartTime": "2026-01-28T14:23:23.2271134-08:00"
+      },
+      {
+        "Name": "ShellExperienceHost",
+        "Id": 7296,
+        "CPU": 1.39,
+        "MemoryMB": 57.1,
+        "Path": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe",
+        "StartTime": "2026-01-28T14:27:16.2754043-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 4616,
+        "CPU": 1.23,
+        "MemoryMB": 38.4,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7093368-08:00"
+      },
+      {
+        "Name": "node",
+        "Id": 5440,
+        "CPU": 1.09,
+        "MemoryMB": 44.6,
+        "Path": "C:\\Program Files\\nodejs\\node.exe",
+        "StartTime": "2026-01-28T14:33:12.6718443-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 2688,
+        "CPU": 1.03,
+        "MemoryMB": 103.1,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.9004864-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 6092,
+        "CPU": 0.89,
+        "MemoryMB": 65.1,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:33:21.1058439-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 4404,
+        "CPU": 0.89,
+        "MemoryMB": 55,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:23.5879459-08:00"
+      },
+      {
+        "Name": "taskhostw",
+        "Id": 2448,
+        "CPU": 0.88,
+        "MemoryMB": 17.8,
+        "Path": "C:\\Windows\\system32\\taskhostw.exe",
+        "StartTime": "2026-01-28T14:17:16.7152641-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 6096,
+        "CPU": 0.75,
+        "MemoryMB": 25.2,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:39.3024837-08:00"
+      },
+      {
+        "Name": "TextInputHost",
+        "Id": 8348,
+        "CPU": 0.7,
+        "MemoryMB": 38,
+        "Path": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe",
+        "StartTime": "2026-01-28T14:18:58.4761971-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 6708,
+        "CPU": 0.67,
+        "MemoryMB": 23.1,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:44.9713234-08:00"
+      },
+      {
+        "Name": "LockApp",
+        "Id": 6532,
+        "CPU": 0.62,
+        "MemoryMB": 42.2,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.LockApp_cw5n1h2txyewy\\LockApp.exe",
+        "StartTime": "2026-01-28T14:17:43.5809711-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 5524,
+        "CPU": 0.62,
+        "MemoryMB": 19.2,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:20:43.5100906-08:00"
+      },
+      {
+        "Name": "smartscreen",
+        "Id": 5068,
+        "CPU": 0.5,
+        "MemoryMB": 31.4,
+        "Path": "C:\\Windows\\System32\\smartscreen.exe",
+        "StartTime": "2026-01-28T14:17:31.1776538-08:00"
+      },
+      {
+        "Name": "WWAHost",
+        "Id": 1872,
+        "CPU": 0.48,
+        "MemoryMB": 51.4,
+        "Path": "C:\\Windows\\system32\\wwahost.exe",
+        "StartTime": "2026-01-28T14:21:41.8426890-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 268,
+        "CPU": 0.44,
+        "MemoryMB": 23,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:27:16.6716683-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 2036,
+        "CPU": 0.41,
+        "MemoryMB": 103.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:50.6202596-08:00"
+      },
+      {
+        "Name": "ApplicationFrameHost",
+        "Id": 4408,
+        "CPU": 0.41,
+        "MemoryMB": 31.4,
+        "Path": "C:\\Windows\\system32\\ApplicationFrameHost.exe",
+        "StartTime": "2026-01-28T14:21:41.8402337-08:00"
+      },
+      {
+        "Name": "taskhostw",
+        "Id": 2408,
+        "CPU": 0.41,
+        "MemoryMB": 14,
+        "Path": "C:\\Windows\\system32\\taskhostw.exe",
+        "StartTime": "2026-01-28T14:17:16.6025471-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 4052,
+        "CPU": 0.34,
+        "MemoryMB": 20.2,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:34.1335374-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7932,
+        "CPU": 0.3,
+        "MemoryMB": 43.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.3388048-08:00"
+      },
+      {
+        "Name": "WinStore.App",
+        "Id": 6856,
+        "CPU": 0.3,
+        "MemoryMB": 3.7,
+        "Path": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_11910.1002.5.0_x64__8wekyb3d8bbwe\\WinStore.App.exe",
+        "StartTime": "2026-01-28T14:23:53.2335722-08:00"
+      },
+      {
+        "Name": "SystemSettingsBroker",
+        "Id": 8704,
+        "CPU": 0.27,
+        "MemoryMB": 18.3,
+        "Path": "C:\\Windows\\System32\\SystemSettingsBroker.exe",
+        "StartTime": "2026-01-28T14:27:16.9151810-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 852,
+        "CPU": 0.17,
+        "MemoryMB": 17,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:21:39.7454994-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 8752,
+        "CPU": 0.16,
+        "MemoryMB": 18.8,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7396452-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 5024,
+        "CPU": 0.14,
+        "MemoryMB": 12.5,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:19:16.4406284-08:00"
+      },
+      {
+        "Name": "conhost",
+        "Id": 5324,
+        "CPU": 0.14,
+        "MemoryMB": 6.2,
+        "Path": "C:\\Windows\\system32\\conhost.exe",
+        "StartTime": "2026-01-28T14:31:46.9881420-08:00"
+      },
+      {
+        "Name": "UserOOBEBroker",
+        "Id": 6720,
+        "CPU": 0.11,
+        "MemoryMB": 9.2,
+        "Path": "C:\\Windows\\System32\\oobe\\UserOOBEBroker.exe",
+        "StartTime": "2026-01-28T14:23:24.2385453-08:00"
+      },
+      {
+        "Name": "SecurityHealthSystray",
+        "Id": 7048,
+        "CPU": 0.11,
+        "MemoryMB": 8.8,
+        "Path": "C:\\Windows\\System32\\SecurityHealthSystray.exe",
+        "StartTime": "2026-01-28T14:17:52.7697210-08:00"
+      }
+    ],
+    "NetworkConnections": [
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 49947,
+        "RemoteAddress": "::1",
+        "RemotePort": 8080,
+        "State": 5,
+        "OwningProcess": 4616,
+        "CreationTime": "2026-01-28T14:33:37.0000000-08:00"
+      },
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49947,
+        "State": 5,
+        "OwningProcess": 5440,
+        "CreationTime": "2026-01-28T14:33:37.0000000-08:00"
+      },
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49945,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49943,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 5,
+        "OwningProcess": 7180,
+        "CreationTime": "2026-01-28T14:33:07.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49942,
+        "RemoteAddress": "20.242.39.171",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49940,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49939,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49938,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49937,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49936,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49935,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49934,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49933,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49932,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49931,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49930,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49929,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49928,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49927,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49926,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49925,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49924,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49923,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49922,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49921,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49920,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49919,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49917,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49916,
+        "RemoteAddress": "4.144.132.114",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49915,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 1860,
+        "CreationTime": "2026-01-28T14:32:17.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49914,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 1860,
+        "CreationTime": "2026-01-28T14:32:17.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49913,
+        "RemoteAddress": "4.144.132.114",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49912,
+        "RemoteAddress": "4.213.25.242",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3316,
+        "CreationTime": "2026-01-28T14:32:15.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49911,
+        "RemoteAddress": "4.213.25.242",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3316,
+        "CreationTime": "2026-01-28T14:32:15.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49909,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49907,
+        "RemoteAddress": "104.208.16.90",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 7932,
+        "CreationTime": "2026-01-28T14:31:39.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49903,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49902,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49898,
+        "RemoteAddress": "150.171.27.11",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 4616,
+        "CreationTime": "2026-01-28T14:28:01.0000000-08:00"
+      }
+    ],
+    "CriticalServices": [
+      {
+        "Name": "AudioEndpointBuilder",
+        "DisplayName": "Windows Audio Endpoint Builder",
+        "Status": 4
+      },
+      {
+        "Name": "Audiosrv",
+        "DisplayName": "Windows Audio",
+        "Status": 4
+      },
+      {
+        "Name": "BFE",
+        "DisplayName": "Base Filtering Engine",
+        "Status": 4
+      },
+      {
+        "Name": "BITS",
+        "DisplayName": "Background Intelligent Transfer Service",
+        "Status": 4
+      },
+      {
+        "Name": "BrokerInfrastructure",
+        "DisplayName": "Background Tasks Infrastructure Service",
+        "Status": 4
+      },
+      {
+        "Name": "CDPSvc",
+        "DisplayName": "Connected Devices Platform Service",
+        "Status": 4
+      },
+      {
+        "Name": "CDPUserSvc_1d4e1",
+        "DisplayName": "CDPUserSvc_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "CoreMessagingRegistrar",
+        "DisplayName": "CoreMessaging",
+        "Status": 4
+      },
+      {
+        "Name": "CryptSvc",
+        "DisplayName": "Cryptographic Services",
+        "Status": 4
+      },
+      {
+        "Name": "DcomLaunch",
+        "DisplayName": "DCOM Server Process Launcher",
+        "Status": 4
+      },
+      {
+        "Name": "Dhcp",
+        "DisplayName": "DHCP Client",
+        "Status": 4
+      },
+      {
+        "Name": "DiagTrack",
+        "DisplayName": "Connected User Experiences and Telemetry",
+        "Status": 4
+      },
+      {
+        "Name": "DispBrokerDesktopSvc",
+        "DisplayName": "Display Policy Service",
+        "Status": 4
+      },
+      {
+        "Name": "Dnscache",
+        "DisplayName": "DNS Client",
+        "Status": 4
+      },
+      {
+        "Name": "DPS",
+        "DisplayName": "Diagnostic Policy Service",
+        "Status": 4
+      },
+      {
+        "Name": "DusmSvc",
+        "DisplayName": "Data Usage",
+        "Status": 4
+      },
+      {
+        "Name": "EventLog",
+        "DisplayName": "Windows Event Log",
+        "Status": 4
+      },
+      {
+        "Name": "EventSystem",
+        "DisplayName": "COM+ Event System",
+        "Status": 4
+      },
+      {
+        "Name": "FontCache",
+        "DisplayName": "Windows Font Cache Service",
+        "Status": 4
+      },
+      {
+        "Name": "gpsvc",
+        "DisplayName": "Group Policy Client",
+        "Status": 4
+      },
+      {
+        "Name": "iphlpsvc",
+        "DisplayName": "IP Helper",
+        "Status": 4
+      },
+      {
+        "Name": "LanmanServer",
+        "DisplayName": "Server",
+        "Status": 4
+      },
+      {
+        "Name": "LanmanWorkstation",
+        "DisplayName": "Workstation",
+        "Status": 4
+      },
+      {
+        "Name": "LSM",
+        "DisplayName": "Local Session Manager",
+        "Status": 4
+      },
+      {
+        "Name": "mpssvc",
+        "DisplayName": "Windows Defender Firewall",
+        "Status": 4
+      },
+      {
+        "Name": "NlaSvc",
+        "DisplayName": "Network Location Awareness",
+        "Status": 4
+      },
+      {
+        "Name": "nsi",
+        "DisplayName": "Network Store Interface Service",
+        "Status": 4
+      },
+      {
+        "Name": "OneSyncSvc_1d4e1",
+        "DisplayName": "OneSyncSvc_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "Power",
+        "DisplayName": "Power",
+        "Status": 4
+      },
+      {
+        "Name": "ProfSvc",
+        "DisplayName": "User Profile Service",
+        "Status": 4
+      },
+      {
+        "Name": "RpcEptMapper",
+        "DisplayName": "RPC Endpoint Mapper",
+        "Status": 4
+      },
+      {
+        "Name": "RpcSs",
+        "DisplayName": "Remote Procedure Call (RPC)",
+        "Status": 4
+      },
+      {
+        "Name": "SamSs",
+        "DisplayName": "Security Accounts Manager",
+        "Status": 4
+      },
+      {
+        "Name": "Schedule",
+        "DisplayName": "Task Scheduler",
+        "Status": 4
+      },
+      {
+        "Name": "SENS",
+        "DisplayName": "System Event Notification Service",
+        "Status": 4
+      },
+      {
+        "Name": "SgrmBroker",
+        "DisplayName": "System Guard Runtime Monitor Broker",
+        "Status": 4
+      },
+      {
+        "Name": "ShellHWDetection",
+        "DisplayName": "Shell Hardware Detection",
+        "Status": 4
+      },
+      {
+        "Name": "Spooler",
+        "DisplayName": "Print Spooler",
+        "Status": 4
+      },
+      {
+        "Name": "sppsvc",
+        "DisplayName": "Software Protection",
+        "Status": 4
+      },
+      {
+        "Name": "StorSvc",
+        "DisplayName": "Storage Service",
+        "Status": 4
+      },
+      {
+        "Name": "SysMain",
+        "DisplayName": "SysMain",
+        "Status": 4
+      },
+      {
+        "Name": "SystemEventsBroker",
+        "DisplayName": "System Events Broker",
+        "Status": 4
+      },
+      {
+        "Name": "Themes",
+        "DisplayName": "Themes",
+        "Status": 4
+      },
+      {
+        "Name": "TrkWks",
+        "DisplayName": "Distributed Link Tracking Client",
+        "Status": 4
+      },
+      {
+        "Name": "UserManager",
+        "DisplayName": "User Manager",
+        "Status": 4
+      },
+      {
+        "Name": "UsoSvc",
+        "DisplayName": "Update Orchestrator Service",
+        "Status": 4
+      },
+      {
+        "Name": "Wcmsvc",
+        "DisplayName": "Windows Connection Manager",
+        "Status": 4
+      },
+      {
+        "Name": "WinDefend",
+        "DisplayName": "Microsoft Defender Antivirus Service",
+        "Status": 4
+      },
+      {
+        "Name": "Winmgmt",
+        "DisplayName": "Windows Management Instrumentation",
+        "Status": 4
+      },
+      {
+        "Name": "WpnService",
+        "DisplayName": "Windows Push Notifications System Service",
+        "Status": 4
+      },
+      {
+        "Name": "WpnUserService_1d4e1",
+        "DisplayName": "WpnUserService_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "wscsvc",
+        "DisplayName": "Security Center",
+        "Status": 4
+      },
+      {
+        "Name": "WSearch",
+        "DisplayName": "Windows Search",
+        "Status": 4
+      }
+    ],
+    "SystemMetrics": {
+      "UptimeDays": 0,
+      "TotalRAMGB": 7.5,
+      "CPULoad": 79.45182860825646,
+      "DiskUsage": 119.34980392456055
+    },
+    "Alerts": {
+      "Type": "ExternalConnections",
+      "Severity": "LOW",
+      "Count": 39,
+      "IPs": [
+        "::1",
+        "14.98.16.9",
+        "20.242.39.171",
+        "57.155.161.64",
+        "57.155.161.95",
+        "4.144.132.114",
+        "40.126.17.132",
+        "4.213.25.242",
+        "104.208.16.90",
+        "150.171.27.11"
+      ]
+    }
+  }
+}
+{
+  "timestamp": "2026-01-28T22:34:28.845Z",
+  "data": {
+    "Timestamp": "2026-01-28T14:34:22.4059387-08:00",
+    "Hostname": "DESKTOP-3SVJNDE",
+    "Username": "desktop-3svjnde\\hyjwd",
+    "OS": "Microsoft Windows 10 Pro",
+    "PID": 6744,
+    "TelemetryType": "endpoint-full",
+    "Processes": [
+      {
+        "Name": "Code",
+        "Id": 6700,
+        "CPU": 44.92,
+        "MemoryMB": 307.1,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.7627610-08:00"
+      },
+      {
+        "Name": "explorer",
+        "Id": 2472,
+        "CPU": 24.64,
+        "MemoryMB": 126.3,
+        "Path": "C:\\Windows\\Explorer.EXE",
+        "StartTime": "2026-01-28T14:17:22.2323488-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7916,
+        "CPU": 21.69,
+        "MemoryMB": 96.5,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.3250388-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 6744,
+        "CPU": 15.69,
+        "MemoryMB": 112.3,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:33:00.3128462-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 6284,
+        "CPU": 15.06,
+        "MemoryMB": 134.8,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:20.5971870-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 1852,
+        "CPU": 9.03,
+        "MemoryMB": 69.6,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:31:48.5059351-08:00"
+      },
+      {
+        "Name": "powershell",
+        "Id": 5572,
+        "CPU": 8.42,
+        "MemoryMB": 69.5,
+        "Path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "StartTime": "2026-01-28T14:32:23.1460903-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 5520,
+        "CPU": 8.16,
+        "MemoryMB": 177.1,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.3952103-08:00"
+      },
+      {
+        "Name": "SearchApp",
+        "Id": 5808,
+        "CPU": 7.12,
+        "MemoryMB": 162.1,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.Windows.Search_cw5n1h2txyewy\\SearchApp.exe",
+        "StartTime": "2026-01-28T14:17:38.0616834-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 8284,
+        "CPU": 6.83,
+        "MemoryMB": 203.6,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.8648706-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7288,
+        "CPU": 5.52,
+        "MemoryMB": 118.7,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.5259227-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 6604,
+        "CPU": 5.34,
+        "MemoryMB": 114.1,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.8821796-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 6108,
+        "CPU": 4.64,
+        "MemoryMB": 120.1,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:23.3045552-08:00"
+      },
+      {
+        "Name": "sihost",
+        "Id": 2128,
+        "CPU": 3.83,
+        "MemoryMB": 26.4,
+        "Path": "C:\\Windows\\system32\\sihost.exe",
+        "StartTime": "2026-01-28T14:17:16.0332544-08:00"
+      },
+      {
+        "Name": "StartMenuExperienceHost",
+        "Id": 5412,
+        "CPU": 3.8,
+        "MemoryMB": 64.2,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe",
+        "StartTime": "2026-01-28T14:17:36.3794979-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 5552,
+        "CPU": 3.23,
+        "MemoryMB": 24.9,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:36.8880300-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 8924,
+        "CPU": 2.95,
+        "MemoryMB": 42.6,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7245865-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 2252,
+        "CPU": 2.22,
+        "MemoryMB": 34.9,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:16.2717762-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 2152,
+        "CPU": 2.08,
+        "MemoryMB": 29.7,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:16.0838731-08:00"
+      },
+      {
+        "Name": "ctfmon",
+        "Id": 2804,
+        "CPU": 2.06,
+        "MemoryMB": 19.7,
+        "Path": null,
+        "StartTime": "2026-01-28T14:17:17.5543919-08:00"
+      },
+      {
+        "Name": "OneDrive",
+        "Id": 7164,
+        "CPU": 1.8,
+        "MemoryMB": 56.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe",
+        "StartTime": "2026-01-28T14:17:54.6947461-08:00"
+      },
+      {
+        "Name": "SystemSettings",
+        "Id": 4744,
+        "CPU": 1.58,
+        "MemoryMB": 3.9,
+        "Path": "C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe",
+        "StartTime": "2026-01-28T14:23:23.2271134-08:00"
+      },
+      {
+        "Name": "ShellExperienceHost",
+        "Id": 7296,
+        "CPU": 1.39,
+        "MemoryMB": 57.1,
+        "Path": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe",
+        "StartTime": "2026-01-28T14:27:16.2754043-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 4616,
+        "CPU": 1.33,
+        "MemoryMB": 38.4,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7093368-08:00"
+      },
+      {
+        "Name": "node",
+        "Id": 5440,
+        "CPU": 1.12,
+        "MemoryMB": 45,
+        "Path": "C:\\Program Files\\nodejs\\node.exe",
+        "StartTime": "2026-01-28T14:33:12.6718443-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 2688,
+        "CPU": 1.08,
+        "MemoryMB": 103.3,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:24.9004864-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 4404,
+        "CPU": 1.05,
+        "MemoryMB": 55.9,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:23.5879459-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 6092,
+        "CPU": 0.98,
+        "MemoryMB": 56.1,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:33:21.1058439-08:00"
+      },
+      {
+        "Name": "taskhostw",
+        "Id": 2448,
+        "CPU": 0.92,
+        "MemoryMB": 17.8,
+        "Path": "C:\\Windows\\system32\\taskhostw.exe",
+        "StartTime": "2026-01-28T14:17:16.7152641-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 5944,
+        "CPU": 0.86,
+        "MemoryMB": 62.1,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:33:51.3956314-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 6096,
+        "CPU": 0.75,
+        "MemoryMB": 25.2,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:39.3024837-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 5524,
+        "CPU": 0.73,
+        "MemoryMB": 25.4,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:20:43.5100906-08:00"
+      },
+      {
+        "Name": "TextInputHost",
+        "Id": 8348,
+        "CPU": 0.7,
+        "MemoryMB": 38,
+        "Path": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe",
+        "StartTime": "2026-01-28T14:18:58.4761971-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 6708,
+        "CPU": 0.67,
+        "MemoryMB": 23.1,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:17:44.9713234-08:00"
+      },
+      {
+        "Name": "LockApp",
+        "Id": 6532,
+        "CPU": 0.62,
+        "MemoryMB": 42.2,
+        "Path": "C:\\Windows\\SystemApps\\Microsoft.LockApp_cw5n1h2txyewy\\LockApp.exe",
+        "StartTime": "2026-01-28T14:17:43.5809711-08:00"
+      },
+      {
+        "Name": "smartscreen",
+        "Id": 5068,
+        "CPU": 0.5,
+        "MemoryMB": 31.4,
+        "Path": "C:\\Windows\\System32\\smartscreen.exe",
+        "StartTime": "2026-01-28T14:17:31.1776538-08:00"
+      },
+      {
+        "Name": "WWAHost",
+        "Id": 1872,
+        "CPU": 0.48,
+        "MemoryMB": 51.4,
+        "Path": "C:\\Windows\\system32\\wwahost.exe",
+        "StartTime": "2026-01-28T14:21:41.8426890-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 268,
+        "CPU": 0.44,
+        "MemoryMB": 23,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:27:16.6716683-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 2036,
+        "CPU": 0.42,
+        "MemoryMB": 103.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:50.6202596-08:00"
+      },
+      {
+        "Name": "ApplicationFrameHost",
+        "Id": 4408,
+        "CPU": 0.41,
+        "MemoryMB": 31.4,
+        "Path": "C:\\Windows\\system32\\ApplicationFrameHost.exe",
+        "StartTime": "2026-01-28T14:21:41.8402337-08:00"
+      },
+      {
+        "Name": "taskhostw",
+        "Id": 2408,
+        "CPU": 0.41,
+        "MemoryMB": 13.9,
+        "Path": "C:\\Windows\\system32\\taskhostw.exe",
+        "StartTime": "2026-01-28T14:17:16.6025471-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 4052,
+        "CPU": 0.34,
+        "MemoryMB": 20.2,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:17:34.1335374-08:00"
+      },
+      {
+        "Name": "Code",
+        "Id": 7932,
+        "CPU": 0.3,
+        "MemoryMB": 43.9,
+        "Path": "C:\\Users\\hyjwd\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+        "StartTime": "2026-01-28T14:31:21.3388048-08:00"
+      },
+      {
+        "Name": "WinStore.App",
+        "Id": 6856,
+        "CPU": 0.3,
+        "MemoryMB": 3.3,
+        "Path": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_11910.1002.5.0_x64__8wekyb3d8bbwe\\WinStore.App.exe",
+        "StartTime": "2026-01-28T14:23:53.2335722-08:00"
+      },
+      {
+        "Name": "SystemSettingsBroker",
+        "Id": 8704,
+        "CPU": 0.27,
+        "MemoryMB": 18.3,
+        "Path": "C:\\Windows\\System32\\SystemSettingsBroker.exe",
+        "StartTime": "2026-01-28T14:27:16.9151810-08:00"
+      },
+      {
+        "Name": "RuntimeBroker",
+        "Id": 852,
+        "CPU": 0.17,
+        "MemoryMB": 17,
+        "Path": "C:\\Windows\\System32\\RuntimeBroker.exe",
+        "StartTime": "2026-01-28T14:21:39.7454994-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 8752,
+        "CPU": 0.16,
+        "MemoryMB": 18.8,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:27:00.7396452-08:00"
+      },
+      {
+        "Name": "msedge",
+        "Id": 5380,
+        "CPU": 0.14,
+        "MemoryMB": 28.3,
+        "Path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+        "StartTime": "2026-01-28T14:33:52.6417686-08:00"
+      },
+      {
+        "Name": "svchost",
+        "Id": 5024,
+        "CPU": 0.14,
+        "MemoryMB": 12.5,
+        "Path": "C:\\Windows\\system32\\svchost.exe",
+        "StartTime": "2026-01-28T14:19:16.4406284-08:00"
+      },
+      {
+        "Name": "conhost",
+        "Id": 5324,
+        "CPU": 0.14,
+        "MemoryMB": 6.2,
+        "Path": "C:\\Windows\\system32\\conhost.exe",
+        "StartTime": "2026-01-28T14:31:46.9881420-08:00"
+      }
+    ],
+    "NetworkConnections": [
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 49949,
+        "RemoteAddress": "::1",
+        "RemotePort": 8080,
+        "State": 5,
+        "OwningProcess": 4616,
+        "CreationTime": "2026-01-28T14:33:51.0000000-08:00"
+      },
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49949,
+        "State": 5,
+        "OwningProcess": 5440,
+        "CreationTime": "2026-01-28T14:33:51.0000000-08:00"
+      },
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49946,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49945,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "::1",
+        "LocalPort": 8080,
+        "RemoteAddress": "::1",
+        "RemotePort": 49944,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49953,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 5,
+        "OwningProcess": 7180,
+        "CreationTime": "2026-01-28T14:34:24.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49951,
+        "RemoteAddress": "57.155.141.113",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3304,
+        "CreationTime": "2026-01-28T14:34:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49943,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49942,
+        "RemoteAddress": "20.242.39.171",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49940,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49939,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49938,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49937,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49936,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49935,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49934,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49933,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49932,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49931,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49930,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49929,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49928,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49927,
+        "RemoteAddress": "57.155.161.64",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49926,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49925,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49924,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49923,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49922,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49921,
+        "RemoteAddress": "57.155.161.95",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49915,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49914,
+        "RemoteAddress": "40.126.17.132",
+        "RemotePort": 443,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49912,
+        "RemoteAddress": "4.213.25.242",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3316,
+        "CreationTime": "2026-01-28T14:32:15.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49911,
+        "RemoteAddress": "4.213.25.242",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 3316,
+        "CreationTime": "2026-01-28T14:32:15.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49909,
+        "RemoteAddress": "14.98.16.9",
+        "RemotePort": 80,
+        "State": 11,
+        "OwningProcess": 0,
+        "CreationTime": "1600-12-31T16:00:00.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49907,
+        "RemoteAddress": "104.208.16.90",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 7932,
+        "CreationTime": "2026-01-28T14:31:39.0000000-08:00"
+      },
+      {
+        "LocalAddress": "192.168.9.128",
+        "LocalPort": 49898,
+        "RemoteAddress": "150.171.27.11",
+        "RemotePort": 443,
+        "State": 5,
+        "OwningProcess": 4616,
+        "CreationTime": "2026-01-28T14:28:01.0000000-08:00"
+      }
+    ],
+    "CriticalServices": [
+      {
+        "Name": "AudioEndpointBuilder",
+        "DisplayName": "Windows Audio Endpoint Builder",
+        "Status": 4
+      },
+      {
+        "Name": "Audiosrv",
+        "DisplayName": "Windows Audio",
+        "Status": 4
+      },
+      {
+        "Name": "BFE",
+        "DisplayName": "Base Filtering Engine",
+        "Status": 4
+      },
+      {
+        "Name": "BITS",
+        "DisplayName": "Background Intelligent Transfer Service",
+        "Status": 4
+      },
+      {
+        "Name": "BrokerInfrastructure",
+        "DisplayName": "Background Tasks Infrastructure Service",
+        "Status": 4
+      },
+      {
+        "Name": "CDPSvc",
+        "DisplayName": "Connected Devices Platform Service",
+        "Status": 4
+      },
+      {
+        "Name": "CDPUserSvc_1d4e1",
+        "DisplayName": "CDPUserSvc_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "CoreMessagingRegistrar",
+        "DisplayName": "CoreMessaging",
+        "Status": 4
+      },
+      {
+        "Name": "CryptSvc",
+        "DisplayName": "Cryptographic Services",
+        "Status": 4
+      },
+      {
+        "Name": "DcomLaunch",
+        "DisplayName": "DCOM Server Process Launcher",
+        "Status": 4
+      },
+      {
+        "Name": "Dhcp",
+        "DisplayName": "DHCP Client",
+        "Status": 4
+      },
+      {
+        "Name": "DiagTrack",
+        "DisplayName": "Connected User Experiences and Telemetry",
+        "Status": 4
+      },
+      {
+        "Name": "DispBrokerDesktopSvc",
+        "DisplayName": "Display Policy Service",
+        "Status": 4
+      },
+      {
+        "Name": "Dnscache",
+        "DisplayName": "DNS Client",
+        "Status": 4
+      },
+      {
+        "Name": "DPS",
+        "DisplayName": "Diagnostic Policy Service",
+        "Status": 4
+      },
+      {
+        "Name": "DusmSvc",
+        "DisplayName": "Data Usage",
+        "Status": 4
+      },
+      {
+        "Name": "EventLog",
+        "DisplayName": "Windows Event Log",
+        "Status": 4
+      },
+      {
+        "Name": "EventSystem",
+        "DisplayName": "COM+ Event System",
+        "Status": 4
+      },
+      {
+        "Name": "FontCache",
+        "DisplayName": "Windows Font Cache Service",
+        "Status": 4
+      },
+      {
+        "Name": "gpsvc",
+        "DisplayName": "Group Policy Client",
+        "Status": 4
+      },
+      {
+        "Name": "iphlpsvc",
+        "DisplayName": "IP Helper",
+        "Status": 4
+      },
+      {
+        "Name": "LanmanServer",
+        "DisplayName": "Server",
+        "Status": 4
+      },
+      {
+        "Name": "LanmanWorkstation",
+        "DisplayName": "Workstation",
+        "Status": 4
+      },
+      {
+        "Name": "LSM",
+        "DisplayName": "Local Session Manager",
+        "Status": 4
+      },
+      {
+        "Name": "mpssvc",
+        "DisplayName": "Windows Defender Firewall",
+        "Status": 4
+      },
+      {
+        "Name": "NlaSvc",
+        "DisplayName": "Network Location Awareness",
+        "Status": 4
+      },
+      {
+        "Name": "nsi",
+        "DisplayName": "Network Store Interface Service",
+        "Status": 4
+      },
+      {
+        "Name": "OneSyncSvc_1d4e1",
+        "DisplayName": "OneSyncSvc_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "Power",
+        "DisplayName": "Power",
+        "Status": 4
+      },
+      {
+        "Name": "ProfSvc",
+        "DisplayName": "User Profile Service",
+        "Status": 4
+      },
+      {
+        "Name": "RpcEptMapper",
+        "DisplayName": "RPC Endpoint Mapper",
+        "Status": 4
+      },
+      {
+        "Name": "RpcSs",
+        "DisplayName": "Remote Procedure Call (RPC)",
+        "Status": 4
+      },
+      {
+        "Name": "SamSs",
+        "DisplayName": "Security Accounts Manager",
+        "Status": 4
+      },
+      {
+        "Name": "Schedule",
+        "DisplayName": "Task Scheduler",
+        "Status": 4
+      },
+      {
+        "Name": "SENS",
+        "DisplayName": "System Event Notification Service",
+        "Status": 4
+      },
+      {
+        "Name": "SgrmBroker",
+        "DisplayName": "System Guard Runtime Monitor Broker",
+        "Status": 4
+      },
+      {
+        "Name": "ShellHWDetection",
+        "DisplayName": "Shell Hardware Detection",
+        "Status": 4
+      },
+      {
+        "Name": "Spooler",
+        "DisplayName": "Print Spooler",
+        "Status": 4
+      },
+      {
+        "Name": "sppsvc",
+        "DisplayName": "Software Protection",
+        "Status": 4
+      },
+      {
+        "Name": "StorSvc",
+        "DisplayName": "Storage Service",
+        "Status": 4
+      },
+      {
+        "Name": "SysMain",
+        "DisplayName": "SysMain",
+        "Status": 4
+      },
+      {
+        "Name": "SystemEventsBroker",
+        "DisplayName": "System Events Broker",
+        "Status": 4
+      },
+      {
+        "Name": "Themes",
+        "DisplayName": "Themes",
+        "Status": 4
+      },
+      {
+        "Name": "TrkWks",
+        "DisplayName": "Distributed Link Tracking Client",
+        "Status": 4
+      },
+      {
+        "Name": "UserManager",
+        "DisplayName": "User Manager",
+        "Status": 4
+      },
+      {
+        "Name": "UsoSvc",
+        "DisplayName": "Update Orchestrator Service",
+        "Status": 4
+      },
+      {
+        "Name": "Wcmsvc",
+        "DisplayName": "Windows Connection Manager",
+        "Status": 4
+      },
+      {
+        "Name": "WinDefend",
+        "DisplayName": "Microsoft Defender Antivirus Service",
+        "Status": 4
+      },
+      {
+        "Name": "Winmgmt",
+        "DisplayName": "Windows Management Instrumentation",
+        "Status": 4
+      },
+      {
+        "Name": "WpnService",
+        "DisplayName": "Windows Push Notifications System Service",
+        "Status": 4
+      },
+      {
+        "Name": "WpnUserService_1d4e1",
+        "DisplayName": "WpnUserService_1d4e1",
+        "Status": 4
+      },
+      {
+        "Name": "wscsvc",
+        "DisplayName": "Security Center",
+        "Status": 4
+      },
+      {
+        "Name": "WSearch",
+        "DisplayName": "Windows Search",
+        "Status": 4
+      }
+    ],
+    "SystemMetrics": {
+      "UptimeDays": 0,
+      "TotalRAMGB": 7.5,
+      "CPULoad": 94.60777238277018,
+      "DiskUsage": 119.34980392456055
+    },
+    "Alerts": [
+      {
+        "Type": "HighSystemLoad",
+        "Severity": "HIGH",
+        "Load": 94.60777238277018
+      },
+      {
+        "Type": "ExternalConnections",
+        "Severity": "LOW",
+        "Count": 36,
+        "IPs": [
+          "::1",
+          "14.98.16.9",
+          "57.155.141.113",
+          "20.242.39.171",
+          "57.155.161.64",
+          "57.155.161.95",
+          "40.126.17.132",
+          "4.213.25.242",
+          "104.208.16.90",
+          "150.171.27.11"
+        ]
+      }
+    ]
+  }
+}
